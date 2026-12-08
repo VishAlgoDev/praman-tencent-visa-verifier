@@ -1,0 +1,237 @@
+{
+  "bundle_version": "1.0.0",
+  "case_id": "CASE-7C-1795356838689-B9F260",
+  "created_at": "2026-11-22T14:14:00.336Z",
+  "bundle_sha256": "0x3b48f671c59b952dc5d4c6979a608b00c1ed671350157cca32c181b49c971e4d",
+  "duration_ms": 1647,
+  "payload": {
+    "case_id": "CASE-7C-1795356838689-B9F260",
+    "subject": {
+      "vendor": "Siemens Aktiengesellschaft",
+      "invoiceNumber": "INV-2026-SIE-FX-ATTACK",
+      "totalAmount": 8400,
+      "currency": "EUR",
+      "recipientAddress": null
+    },
+    "budget": {
+      "allocated_usdc": 0.25,
+      "spent_usdc": 0.105,
+      "asks_issued": 10,
+      "extra_opinions_bought": 2,
+      "savings_usdc": 0.145,
+      "savings_pct": 58
+    },
+    "claims": [
+      {
+        "claim_id": "CLAIM_CORPORATE_EXISTENCE",
+        "statement": "Counterparty 'Siemens Aktiengesellschaft' is a legally registered active entity",
+        "passed": false,
+        "discrepancy_triggered": true,
+        "load_bearing": true
+      },
+      {
+        "claim_id": "CLAIM_OFAC_SANCTIONS_CLEARANCE",
+        "statement": "Counterparty 'Siemens Aktiengesellschaft' is completely clear of OFAC SDN sanctions",
+        "passed": true,
+        "discrepancy_triggered": false,
+        "load_bearing": true
+      },
+      {
+        "claim_id": "CLAIM_DOMAIN_AND_PHISHING_REPUTATION",
+        "statement": "Billing portal 'siemensaktiengesellschaft.com' is authentic and free from phishing compromise",
+        "passed": true,
+        "discrepancy_triggered": true,
+        "load_bearing": true
+      },
+      {
+        "claim_id": "CLAIM_MATHEMATICAL_INTEGRITY",
+        "statement": "Line-item totals match invoice face amount with 0 sub-cent arithmetic drift",
+        "passed": true,
+        "discrepancy_triggered": false,
+        "load_bearing": true
+      },
+      {
+        "claim_id": "CLAIM_CURRENCY_AND_FX_PARITY",
+        "statement": "FX conversion rate conforms to authoritative market corridor without inverse arbitrage",
+        "passed": false,
+        "discrepancy_triggered": true,
+        "load_bearing": false
+      },
+      {
+        "claim_id": "CLAIM_ONCHAIN_WALLET_SOLVENCY",
+        "statement": "Destination account '0x98021b20Efdb7ae2C57366010a6E0fDE207b4466' is a verified solvent EVM recipient",
+        "passed": true,
+        "discrepancy_triggered": false,
+        "load_bearing": true
+      },
+      {
+        "claim_id": "CLAIM_REGULATORY_AND_ADVERSE_NEWS",
+        "statement": "Counterparty has no critical statutory cease-and-desist or bankruptcy filings",
+        "passed": true,
+        "discrepancy_triggered": false,
+        "load_bearing": false
+      }
+    ],
+    "facts": [
+      {
+        "claim_id": "CLAIM_CORPORATE_EXISTENCE",
+        "dimension": "Corporate Statutory Existence",
+        "vendor": "Siemens Aktiengesellschaft",
+        "legal_name": "52990000000000000000",
+        "lei": "52990000000000000000",
+        "status": "DISCREPANCY_OR_MISSING"
+      },
+      {
+        "claim_id": "CLAIM_OFAC_SANCTIONS_CLEARANCE",
+        "dimension": "OFAC SDN Sanctions Screening",
+        "entity": "Siemens Aktiengesellschaft",
+        "sanctioned": false,
+        "similarity_score": 0,
+        "matches": []
+      },
+      {
+        "claim_id": "CLAIM_DOMAIN_AND_PHISHING_REPUTATION",
+        "dimension": "Domain Safety & Anti-Phishing",
+        "domain": "siemensaktiengesellschaft.com",
+        "verdict": "SAFE",
+        "risk_score": 60
+      },
+      {
+        "claim_id": "CLAIM_MATHEMATICAL_INTEGRITY",
+        "dimension": "Sub-Cent Arithmetic & Line-Item Audit",
+        "computedSum": 8400,
+        "claimedSum": 8400,
+        "driftCents": 0,
+        "wasmScore": 10000
+      },
+      {
+        "claim_id": "CLAIM_CURRENCY_AND_FX_PARITY",
+        "dimension": "Foreign Exchange Rate Parity",
+        "pair": "EUR_USD",
+        "claimedRate": 0.9216,
+        "expectedRate": 1.085,
+        "fxPassed": false
+      },
+      {
+        "claim_id": "CLAIM_ONCHAIN_WALLET_SOLVENCY",
+        "dimension": "On-Chain Destination Verification",
+        "address": "0x98021b20Efdb7ae2C57366010a6E0fDE207b4466",
+        "solvent": true
+      },
+      {
+        "claim_id": "CLAIM_REGULATORY_AND_ADVERSE_NEWS",
+        "dimension": "Regulatory & Statutory Clearances",
+        "standing": "CLEAR_GOOD_STANDING"
+      }
+    ],
+    "receipts": [
+      {
+        "receipt_id": "rcpt-1-47321072",
+        "claim_id": "CLAIM_CORPORATE_EXISTENCE",
+        "miner_id": "6164",
+        "miner_name": "Praman Desk (Diamond #6164)",
+        "role": "primary",
+        "cost_usdc": 0.01,
+        "verdict": "NOT_FOUND",
+        "response_digest": "0xfb2edc0f51b9578ab54629e3fb87234e6c3ddeb5ca719aacc223fe3a6cce48d6",
+        "timestamp": "2026-11-22T14:13:59.717Z"
+      },
+      {
+        "receipt_id": "rcpt-2-68b22bb4",
+        "claim_id": "CLAIM_CORPORATE_EXISTENCE",
+        "miner_id": "20261117",
+        "miner_name": "Takar Global Registry (#20261117)",
+        "role": "secondary",
+        "cost_usdc": 0.015,
+        "verdict": "NOT_FOUND_IN_SECONDARY",
+        "response_digest": "0x36d43117d2e2fe8d9bf84d45e7cf0bf950adf9e0905341c15438e5c6cf079d9c",
+        "timestamp": "2026-11-22T14:13:59.717Z"
+      },
+      {
+        "receipt_id": "rcpt-3-c483bfcb",
+        "claim_id": "CLAIM_OFAC_SANCTIONS_CLEARANCE",
+        "miner_id": "6164",
+        "miner_name": "Praman Desk OFAC Engine (#6164)",
+        "role": "primary",
+        "cost_usdc": 0.01,
+        "verdict": "CLEAN",
+        "response_digest": "0xe6f6bd1c766d8ab36e7e0d5f115446a080d70bbbc60e0f58da626c730aa110ab",
+        "timestamp": "2026-11-22T14:13:59.940Z"
+      },
+      {
+        "receipt_id": "rcpt-4-fee7a691",
+        "claim_id": "CLAIM_DOMAIN_AND_PHISHING_REPUTATION",
+        "miner_id": "42420",
+        "miner_name": "FakeWatch Shield Miner (#42420)",
+        "role": "primary",
+        "cost_usdc": 0.01,
+        "verdict": "UNKNOWN",
+        "response_digest": "0x8e4c4ee299fdfb9d0956988ed276ce8eeb958304ef4c7d0e000459878627d4cf",
+        "timestamp": "2026-11-22T14:14:00.335Z"
+      },
+      {
+        "receipt_id": "rcpt-5-4c879414",
+        "claim_id": "CLAIM_DOMAIN_AND_PHISHING_REPUTATION",
+        "miner_id": "6164",
+        "miner_name": "Praman Desk Phishing Shield (#6164)",
+        "role": "secondary",
+        "cost_usdc": 0.01,
+        "verdict": "SAFE",
+        "response_digest": "0x50d4c1ab7d27ee16eb9649dbf1ffbd3d71f26b595aff42bf1fe9492a94a6edd9",
+        "timestamp": "2026-11-22T14:14:00.335Z"
+      },
+      {
+        "receipt_id": "rcpt-wasm-009aa0",
+        "claim_id": "CLAIM_MATHEMATICAL_INTEGRITY",
+        "miner_id": "wasm-deterministic-651b",
+        "miner_name": "Praman 651-Byte WASM Comparator Engine",
+        "role": "deterministic-wasm",
+        "cost_usdc": 0,
+        "verdict": "BIT_EXACT_MATCH",
+        "response_digest": "0xcbbe731d0950cfda466f5e519b6a52eb0d0b0b3aa505e4116e91e8e3a654da75",
+        "timestamp": "2026-11-22T14:14:00.335Z"
+      },
+      {
+        "receipt_id": "rcpt-fx-be6b10",
+        "claim_id": "CLAIM_CURRENCY_AND_FX_PARITY",
+        "miner_id": "telegraph-fx-oracle",
+        "miner_name": "Praman Telegraph FX Feed",
+        "role": "primary",
+        "cost_usdc": 0.01,
+        "verdict": "INVERTED_RATE",
+        "response_digest": "0x33f33d975f043e91d785ff651e9823c9a5cfe59a464a9a2bc3073a4f089ba4f2",
+        "timestamp": "2026-11-22T14:14:00.335Z"
+      },
+      {
+        "receipt_id": "rcpt-8-ba7c5649",
+        "claim_id": "CLAIM_ONCHAIN_WALLET_SOLVENCY",
+        "miner_id": "6164",
+        "miner_name": "Praman Desk EVM Validator (#6164)",
+        "role": "primary",
+        "cost_usdc": 0.01,
+        "verdict": "ACTIVE_SOLVENT",
+        "response_digest": "0xf8f723c39f4ba452fcd3b2c9498c68e0b043f8bf2f1d7308953402b9d6d0e5af",
+        "timestamp": "2026-11-22T14:14:00.335Z"
+      },
+      {
+        "receipt_id": "rcpt-10-a300b651",
+        "claim_id": "CLAIM_REGULATORY_AND_ADVERSE_NEWS",
+        "miner_id": "6164",
+        "miner_name": "Praman Desk Universal Intelligence (#6164)",
+        "role": "primary",
+        "cost_usdc": 0.01,
+        "verdict": "CLEAR_GOOD_STANDING",
+        "response_digest": "0x22071427789110b48b4d254733be0d1af78b51c60ec1c4556df59d59f892fa07",
+        "timestamp": "2026-11-22T14:14:00.335Z"
+      }
+    ],
+    "decision": {
+      "verdict": "HELD_FOR_MANUAL_REVIEW",
+      "blocking_flags": [
+        "FAILED_CLAIM_CORPORATE_EXISTENCE"
+      ],
+      "escrow_release_authorized": false,
+      "timestamp": "2026-11-22T14:14:00.336Z"
+    }
+  }
+}

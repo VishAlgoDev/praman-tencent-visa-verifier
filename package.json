@@ -1,0 +1,18 @@
+{
+  "name": "praman-tencent-visa-verifier",
+  "version": "1.0.0",
+  "description": "Fail-closed pre-payment guard for Tencent/Alipay cross-border commercial invoices and Visa B2B disbursements using Telegraph Protocol WASM reconciliation.",
+  "type": "module",
+  "scripts": {
+    "test": "node examples/tencent-visa-commercial/test-tencent-visa-openclaw.mjs",
+    "demo": "node examples/tencent-visa-commercial/tencent-decision-assurance.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@solana/web3.js": "^1.95.8",
+    "@x402/evm": "^2.30.0",
+    "@x402/fetch": "^2.30.0",
+    "viem": "^2.57.17"
+  },
+  "license": "MIT"
+}
